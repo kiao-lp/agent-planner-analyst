@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "apm": []
+  },
+  "description": "Planner-Analyst",
+  "name": "agent-planner-analyst",
+  "targets": [
+    "codex",
+    "claude"
+  ],
+  "version": "0.0.0"
+}
