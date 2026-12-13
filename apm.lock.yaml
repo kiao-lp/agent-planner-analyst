@@ -1,0 +1,742 @@
+lockfile_version: '4'
+apm_version: 0.39.1
+manifest_targets:
+- claude
+- codex
+dependencies:
+- repo_url: kiao-lp/mcp-hybridflow
+  name: mcp-hybridflow
+  host: github.com
+  resolved_commit: 6409f29a0daa5c6b88062f669c9ff16b77f72ac7
+  version: 2.6.0
+  package_type: apm_package
+  content_hash: sha256:2b52ee53f5d1934a51b92f63427bdc7623b57002a2e01ec613a0ed58a489e19f
+  package_targets:
+  - claude
+  - codex
+- repo_url: kiao-lp/skill-beautiful-prose
+  name: beautiful-prose
+  host: github.com
+  resolved_commit: 61578f1803011a05a8bf5c4763b855c4e30bbaec
+  version: 3.0.0
+  package_type: hybrid
+  deployed_files:
+  - .agents/skills/skill-beautiful-prose
+  - .agents/skills/skill-beautiful-prose/LICENSE
+  - .agents/skills/skill-beautiful-prose/README.md
+  - .agents/skills/skill-beautiful-prose/SKILL.md
+  - .agents/skills/skill-beautiful-prose/apm.yml
+  - .claude/skills/skill-beautiful-prose
+  - .claude/skills/skill-beautiful-prose/LICENSE
+  - .claude/skills/skill-beautiful-prose/README.md
+  - .claude/skills/skill-beautiful-prose/SKILL.md
+  - .claude/skills/skill-beautiful-prose/apm.yml
+  deployed_file_hashes:
+    .agents/skills/skill-beautiful-prose/LICENSE: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
+    .agents/skills/skill-beautiful-prose/README.md: sha256:fb30853a2a9ef1002bb27c9e20dd2b3e8076e4f515e44ed439b9e29c4de108fd
+    .agents/skills/skill-beautiful-prose/SKILL.md: sha256:499126c947f7a206f89f925eb1a723907bcad1d4b2f2b5d56a42b0835f14682e
+    .agents/skills/skill-beautiful-prose/apm.yml: sha256:151bbcdf9cf86e387965550d864489fbd764de3892a717fecd8423b0b49b68dc
+    .claude/skills/skill-beautiful-prose/LICENSE: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
+    .claude/skills/skill-beautiful-prose/README.md: sha256:fb30853a2a9ef1002bb27c9e20dd2b3e8076e4f515e44ed439b9e29c4de108fd
+    .claude/skills/skill-beautiful-prose/SKILL.md: sha256:499126c947f7a206f89f925eb1a723907bcad1d4b2f2b5d56a42b0835f14682e
+    .claude/skills/skill-beautiful-prose/apm.yml: sha256:151bbcdf9cf86e387965550d864489fbd764de3892a717fecd8423b0b49b68dc
+  content_hash: sha256:37c2365d836ddb0a071ed112f4da69fccb58d46401c0deb95884677c3f696879
+  package_targets:
+  - claude
+  - codex
+- repo_url: kiao-lp/skill-hybridflow
+  name: hybridflow
+  host: github.com
+  resolved_commit: c0b80173aa1acb4ab3e9c3c915851d2a01e874ac
+  version: 1.6.0
+  package_type: hybrid
+  deployed_files:
+  - .agents/skills/skill-hybridflow
+  - .agents/skills/skill-hybridflow/.gitignore
+  - .agents/skills/skill-hybridflow/SKILL.md
+  - .agents/skills/skill-hybridflow/apm.yml
+  - .agents/skills/skill-hybridflow/kiao.lock.json
+  - .agents/skills/skill-hybridflow/references/api-curl.md
+  - .agents/skills/skill-hybridflow/references/cards.md
+  - .agents/skills/skill-hybridflow/references/chains.md
+  - .agents/skills/skill-hybridflow/references/execution/agents.md
+  - .agents/skills/skill-hybridflow/references/execution/runners.md
+  - .agents/skills/skill-hybridflow/references/execution/runs.md
+  - .agents/skills/skill-hybridflow/references/execution/system-scripts.md
+  - .agents/skills/skill-hybridflow/references/geometry.md
+  - .agents/skills/skill-hybridflow/references/operations.md
+  - .agents/skills/skill-hybridflow/references/operations/lifecycle.md
+  - .agents/skills/skill-hybridflow/references/operations/observation.md
+  - .agents/skills/skill-hybridflow/references/reuse/copying.md
+  - .agents/skills/skill-hybridflow/references/reuse/templates.md
+  - .agents/skills/skill-hybridflow/references/reuse/workflows.md
+  - .agents/skills/skill-hybridflow/references/structured-data.md
+  - .claude/skills/skill-hybridflow
+  - .claude/skills/skill-hybridflow/.gitignore
+  - .claude/skills/skill-hybridflow/SKILL.md
+  - .claude/skills/skill-hybridflow/apm.yml
+  - .claude/skills/skill-hybridflow/kiao.lock.json
+  - .claude/skills/skill-hybridflow/references/api-curl.md
+  - .claude/skills/skill-hybridflow/references/cards.md
+  - .claude/skills/skill-hybridflow/references/chains.md
+  - .claude/skills/skill-hybridflow/references/execution/agents.md
+  - .claude/skills/skill-hybridflow/references/execution/runners.md
+  - .claude/skills/skill-hybridflow/references/execution/runs.md
+  - .claude/skills/skill-hybridflow/references/execution/system-scripts.md
+  - .claude/skills/skill-hybridflow/references/geometry.md
+  - .claude/skills/skill-hybridflow/references/operations.md
+  - .claude/skills/skill-hybridflow/references/operations/lifecycle.md
+  - .claude/skills/skill-hybridflow/references/operations/observation.md
+  - .claude/skills/skill-hybridflow/references/reuse/copying.md
+  - .claude/skills/skill-hybridflow/references/reuse/templates.md
+  - .claude/skills/skill-hybridflow/references/reuse/workflows.md
+  - .claude/skills/skill-hybridflow/references/structured-data.md
+  deployed_file_hashes:
+    .agents/skills/skill-hybridflow/.gitignore: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
+    .agents/skills/skill-hybridflow/SKILL.md: sha256:8b49eeb67c13ce96c2d4edb786d9e11bc42f8c6a7b50c260fc96964f21cdaaa1
+    .agents/skills/skill-hybridflow/apm.yml: sha256:5829a7175bd9b633002583a413bd169bcfe518fc41adc59fc670a74e9222d226
+    .agents/skills/skill-hybridflow/kiao.lock.json: sha256:3544ceb6d9770ba4a72e429a8a73eec3313c482365c4b8c35784f3709e4a0571
+    .agents/skills/skill-hybridflow/references/api-curl.md: sha256:0d4f3db3305c768156d0a6ca7599253754e19d977a193d390faf1aa0d573ed2c
+    .agents/skills/skill-hybridflow/references/cards.md: sha256:3d266fd04966d8491c4634d26d45103e06cee1c08962add66c5ccf139a9beadf
+    .agents/skills/skill-hybridflow/references/chains.md: sha256:671866501c2eea3496f293b4267e540a2766120fb698b40500df44ee081ae214
+    .agents/skills/skill-hybridflow/references/execution/agents.md: sha256:5deb99ba3b3369f4171a5c958c67677e1a390a1ff056659adea7467c3a7d4296
+    .agents/skills/skill-hybridflow/references/execution/runners.md: sha256:2b27270ee8d25f4882f1a52dee91ed0ca87073ad0c2adcba0fb5f6849f116f94
+    .agents/skills/skill-hybridflow/references/execution/runs.md: sha256:1d49602d1f885fb1c18b1faff339eb233244242a43e929b94701798e9d3dbd10
+    .agents/skills/skill-hybridflow/references/execution/system-scripts.md: sha256:88df44518860877990c767d5cd5954499da416de74f6cc1265cd5644344f0763
+    .agents/skills/skill-hybridflow/references/geometry.md: sha256:e6739d7254b37095968e0526b7bdf695027d49b7bf1d7be7a115013169d84064
+    .agents/skills/skill-hybridflow/references/operations.md: sha256:4fb075ed17d81d1b4b5a56cefbdc3f28a815e6920cf1f61953122229a690915c
+    .agents/skills/skill-hybridflow/references/operations/lifecycle.md: sha256:0bebc313115fa67421dc18f5c2ae649639048f695d2d12956623c4032c64c5b7
+    .agents/skills/skill-hybridflow/references/operations/observation.md: sha256:18b1a53f0c375c4736dfc82da20009fd1dd925a9f0655b5945da78ef5fb2fe72
+    .agents/skills/skill-hybridflow/references/reuse/copying.md: sha256:e863316b9b96dd6cebb7942afeacdfe7ac1ea66f1c814a87eba9ee6a1b3ba9a2
+    .agents/skills/skill-hybridflow/references/reuse/templates.md: sha256:9c5dd9a1a483652bef06af843deae211896c61be15812da3a02a53d38b787284
+    .agents/skills/skill-hybridflow/references/reuse/workflows.md: sha256:4ff50fe941717040e2f3bb0291ba87dc6cfd4133a01b7a3e844286355ac7878c
+    .agents/skills/skill-hybridflow/references/structured-data.md: sha256:ba92af1f45382e50f6918cec1ad58c3b0e1e9bc3aad7b67c58a3d6bb2ff4f227
+    .claude/skills/skill-hybridflow/.gitignore: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
+    .claude/skills/skill-hybridflow/SKILL.md: sha256:8b49eeb67c13ce96c2d4edb786d9e11bc42f8c6a7b50c260fc96964f21cdaaa1
+    .claude/skills/skill-hybridflow/apm.yml: sha256:5829a7175bd9b633002583a413bd169bcfe518fc41adc59fc670a74e9222d226
+    .claude/skills/skill-hybridflow/kiao.lock.json: sha256:3544ceb6d9770ba4a72e429a8a73eec3313c482365c4b8c35784f3709e4a0571
+    .claude/skills/skill-hybridflow/references/api-curl.md: sha256:0d4f3db3305c768156d0a6ca7599253754e19d977a193d390faf1aa0d573ed2c
+    .claude/skills/skill-hybridflow/references/cards.md: sha256:3d266fd04966d8491c4634d26d45103e06cee1c08962add66c5ccf139a9beadf
+    .claude/skills/skill-hybridflow/references/chains.md: sha256:671866501c2eea3496f293b4267e540a2766120fb698b40500df44ee081ae214
+    .claude/skills/skill-hybridflow/references/execution/agents.md: sha256:5deb99ba3b3369f4171a5c958c67677e1a390a1ff056659adea7467c3a7d4296
+    .claude/skills/skill-hybridflow/references/execution/runners.md: sha256:2b27270ee8d25f4882f1a52dee91ed0ca87073ad0c2adcba0fb5f6849f116f94
+    .claude/skills/skill-hybridflow/references/execution/runs.md: sha256:1d49602d1f885fb1c18b1faff339eb233244242a43e929b94701798e9d3dbd10
+    .claude/skills/skill-hybridflow/references/execution/system-scripts.md: sha256:88df44518860877990c767d5cd5954499da416de74f6cc1265cd5644344f0763
+    .claude/skills/skill-hybridflow/references/geometry.md: sha256:e6739d7254b37095968e0526b7bdf695027d49b7bf1d7be7a115013169d84064
+    .claude/skills/skill-hybridflow/references/operations.md: sha256:4fb075ed17d81d1b4b5a56cefbdc3f28a815e6920cf1f61953122229a690915c
+    .claude/skills/skill-hybridflow/references/operations/lifecycle.md: sha256:0bebc313115fa67421dc18f5c2ae649639048f695d2d12956623c4032c64c5b7
+    .claude/skills/skill-hybridflow/references/operations/observation.md: sha256:18b1a53f0c375c4736dfc82da20009fd1dd925a9f0655b5945da78ef5fb2fe72
+    .claude/skills/skill-hybridflow/references/reuse/copying.md: sha256:e863316b9b96dd6cebb7942afeacdfe7ac1ea66f1c814a87eba9ee6a1b3ba9a2
+    .claude/skills/skill-hybridflow/references/reuse/templates.md: sha256:9c5dd9a1a483652bef06af843deae211896c61be15812da3a02a53d38b787284
+    .claude/skills/skill-hybridflow/references/reuse/workflows.md: sha256:4ff50fe941717040e2f3bb0291ba87dc6cfd4133a01b7a3e844286355ac7878c
+    .claude/skills/skill-hybridflow/references/structured-data.md: sha256:ba92af1f45382e50f6918cec1ad58c3b0e1e9bc3aad7b67c58a3d6bb2ff4f227
+  content_hash: sha256:f52ab5b3522c07baaec523eee9b54c846485d056742580d594c52a6bb49c0dfa
+  package_targets:
+  - claude
+  - codex
+- repo_url: kiao-lp/skill-mindmap
+  name: mindmap
+  host: github.com
+  resolved_commit: 15ce5f9b336aadea39bac8807ba4a3d0e92cf323
+  version: 1.0.1
+  package_type: hybrid
+  deployed_files:
+  - .agents/skills/skill-mindmap
+  - .agents/skills/skill-mindmap/.gitignore
+  - .agents/skills/skill-mindmap/SKILL.md
+  - .agents/skills/skill-mindmap/apm.yml
+  - .claude/skills/skill-mindmap
+  - .claude/skills/skill-mindmap/.gitignore
+  - .claude/skills/skill-mindmap/SKILL.md
+  - .claude/skills/skill-mindmap/apm.yml
+  deployed_file_hashes:
+    .agents/skills/skill-mindmap/.gitignore: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
+    .agents/skills/skill-mindmap/SKILL.md: sha256:2d6299072ddd91168ffa8536f73cd542236fa6c9a52ade25609e7a256e80d909
+    .agents/skills/skill-mindmap/apm.yml: sha256:f3be5d5154311c6ee2ba6a6f1b0ceec67ff63e8afa804b6523e2aecb988cc911
+    .claude/skills/skill-mindmap/.gitignore: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
+    .claude/skills/skill-mindmap/SKILL.md: sha256:2d6299072ddd91168ffa8536f73cd542236fa6c9a52ade25609e7a256e80d909
+    .claude/skills/skill-mindmap/apm.yml: sha256:f3be5d5154311c6ee2ba6a6f1b0ceec67ff63e8afa804b6523e2aecb988cc911
+  content_hash: sha256:1d104a1bdeadaa5ee037234aa0c4825559ad20972a272dbfc86de09524b76012
+  package_targets:
+  - claude
+  - codex
+deployments:
+- kind: project-relative
+  target: claude
+  value: .claude/agents/agent-planner-analyst.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:194d6ed45e4a0442397c3101078b58db0fe3ea8d901c69575042b35c1474561f
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-beautiful-prose
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-beautiful-prose/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-beautiful-prose/README.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:fb30853a2a9ef1002bb27c9e20dd2b3e8076e4f515e44ed439b9e29c4de108fd
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-beautiful-prose/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:499126c947f7a206f89f925eb1a723907bcad1d4b2f2b5d56a42b0835f14682e
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-beautiful-prose/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:151bbcdf9cf86e387965550d864489fbd764de3892a717fecd8423b0b49b68dc
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/.gitignore
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:8b49eeb67c13ce96c2d4edb786d9e11bc42f8c6a7b50c260fc96964f21cdaaa1
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:5829a7175bd9b633002583a413bd169bcfe518fc41adc59fc670a74e9222d226
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/kiao.lock.json
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:3544ceb6d9770ba4a72e429a8a73eec3313c482365c4b8c35784f3709e4a0571
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/api-curl.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:0d4f3db3305c768156d0a6ca7599253754e19d977a193d390faf1aa0d573ed2c
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/cards.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:3d266fd04966d8491c4634d26d45103e06cee1c08962add66c5ccf139a9beadf
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/chains.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:671866501c2eea3496f293b4267e540a2766120fb698b40500df44ee081ae214
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/execution/agents.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:5deb99ba3b3369f4171a5c958c67677e1a390a1ff056659adea7467c3a7d4296
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/execution/runners.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:2b27270ee8d25f4882f1a52dee91ed0ca87073ad0c2adcba0fb5f6849f116f94
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/execution/runs.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:1d49602d1f885fb1c18b1faff339eb233244242a43e929b94701798e9d3dbd10
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/execution/system-scripts.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:88df44518860877990c767d5cd5954499da416de74f6cc1265cd5644344f0763
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/geometry.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:e6739d7254b37095968e0526b7bdf695027d49b7bf1d7be7a115013169d84064
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/operations.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:4fb075ed17d81d1b4b5a56cefbdc3f28a815e6920cf1f61953122229a690915c
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/operations/lifecycle.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:0bebc313115fa67421dc18f5c2ae649639048f695d2d12956623c4032c64c5b7
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/operations/observation.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:18b1a53f0c375c4736dfc82da20009fd1dd925a9f0655b5945da78ef5fb2fe72
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/reuse/copying.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:e863316b9b96dd6cebb7942afeacdfe7ac1ea66f1c814a87eba9ee6a1b3ba9a2
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/reuse/templates.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:9c5dd9a1a483652bef06af843deae211896c61be15812da3a02a53d38b787284
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/reuse/workflows.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:4ff50fe941717040e2f3bb0291ba87dc6cfd4133a01b7a3e844286355ac7878c
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-hybridflow/references/structured-data.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:ba92af1f45382e50f6918cec1ad58c3b0e1e9bc3aad7b67c58a3d6bb2ff4f227
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-mindmap
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-mindmap
+  active_owner: kiao-lp/skill-mindmap
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-mindmap/.gitignore
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-mindmap
+  active_owner: kiao-lp/skill-mindmap
+  content_hash: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-mindmap/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-mindmap
+  active_owner: kiao-lp/skill-mindmap
+  content_hash: sha256:2d6299072ddd91168ffa8536f73cd542236fa6c9a52ade25609e7a256e80d909
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-mindmap/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-mindmap
+  active_owner: kiao-lp/skill-mindmap
+  content_hash: sha256:f3be5d5154311c6ee2ba6a6f1b0ceec67ff63e8afa804b6523e2aecb988cc911
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-beautiful-prose
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-beautiful-prose/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:4948e231a61cf3e1a9fc60ef553994324f2e9f6c6d29aa9d267f55131e158c3a
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-beautiful-prose/README.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:fb30853a2a9ef1002bb27c9e20dd2b3e8076e4f515e44ed439b9e29c4de108fd
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-beautiful-prose/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:499126c947f7a206f89f925eb1a723907bcad1d4b2f2b5d56a42b0835f14682e
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-beautiful-prose/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-beautiful-prose
+  active_owner: kiao-lp/skill-beautiful-prose
+  content_hash: sha256:151bbcdf9cf86e387965550d864489fbd764de3892a717fecd8423b0b49b68dc
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/.gitignore
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:8b49eeb67c13ce96c2d4edb786d9e11bc42f8c6a7b50c260fc96964f21cdaaa1
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:5829a7175bd9b633002583a413bd169bcfe518fc41adc59fc670a74e9222d226
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/kiao.lock.json
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:3544ceb6d9770ba4a72e429a8a73eec3313c482365c4b8c35784f3709e4a0571
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/api-curl.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:0d4f3db3305c768156d0a6ca7599253754e19d977a193d390faf1aa0d573ed2c
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/cards.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:3d266fd04966d8491c4634d26d45103e06cee1c08962add66c5ccf139a9beadf
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/chains.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:671866501c2eea3496f293b4267e540a2766120fb698b40500df44ee081ae214
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/execution/agents.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:5deb99ba3b3369f4171a5c958c67677e1a390a1ff056659adea7467c3a7d4296
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/execution/runners.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:2b27270ee8d25f4882f1a52dee91ed0ca87073ad0c2adcba0fb5f6849f116f94
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/execution/runs.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:1d49602d1f885fb1c18b1faff339eb233244242a43e929b94701798e9d3dbd10
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/execution/system-scripts.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:88df44518860877990c767d5cd5954499da416de74f6cc1265cd5644344f0763
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/geometry.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:e6739d7254b37095968e0526b7bdf695027d49b7bf1d7be7a115013169d84064
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/operations.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:4fb075ed17d81d1b4b5a56cefbdc3f28a815e6920cf1f61953122229a690915c
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/operations/lifecycle.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:0bebc313115fa67421dc18f5c2ae649639048f695d2d12956623c4032c64c5b7
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/operations/observation.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:18b1a53f0c375c4736dfc82da20009fd1dd925a9f0655b5945da78ef5fb2fe72
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/reuse/copying.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:e863316b9b96dd6cebb7942afeacdfe7ac1ea66f1c814a87eba9ee6a1b3ba9a2
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/reuse/templates.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:9c5dd9a1a483652bef06af843deae211896c61be15812da3a02a53d38b787284
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/reuse/workflows.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:4ff50fe941717040e2f3bb0291ba87dc6cfd4133a01b7a3e844286355ac7878c
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-hybridflow/references/structured-data.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-hybridflow
+  active_owner: kiao-lp/skill-hybridflow
+  content_hash: sha256:ba92af1f45382e50f6918cec1ad58c3b0e1e9bc3aad7b67c58a3d6bb2ff4f227
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-mindmap
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-mindmap
+  active_owner: kiao-lp/skill-mindmap
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-mindmap/.gitignore
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-mindmap
+  active_owner: kiao-lp/skill-mindmap
+  content_hash: sha256:7cca993605bfa4475dc4679755307ef2d079105f64954c091a1a23746e936528
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-mindmap/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-mindmap
+  active_owner: kiao-lp/skill-mindmap
+  content_hash: sha256:2d6299072ddd91168ffa8536f73cd542236fa6c9a52ade25609e7a256e80d909
+- kind: project-relative
+  target: codex
+  value: .agents/skills/skill-mindmap/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-mindmap
+  active_owner: kiao-lp/skill-mindmap
+  content_hash: sha256:f3be5d5154311c6ee2ba6a6f1b0ceec67ff63e8afa804b6523e2aecb988cc911
+- kind: project-relative
+  target: codex
+  value: .codex/agents/agent-planner-analyst.toml
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:15e5f146fc693ad1a8fefdec57f9e83bcbe5c0dce1630fefa93aae3c383b8ee7
+- kind: uri
+  target: mcp
+  value: kiao-hybridflow
+  runtime: claude
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:18b8c2e9ce58c99af975d36419bd72604a4725f8e114da3ef56c7aa9010fe0ec
+- kind: uri
+  target: mcp
+  value: kiao-hybridflow
+  runtime: codex
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:8451bddfc1c549b499228d5eb37ad3638beb8269c646b5082c4f6e7dc4885864
+mcp_servers:
+- kiao-hybridflow
+mcp_configs:
+  kiao-hybridflow:
+    name: kiao-hybridflow
+    transport: stdio
+    registry: false
+    command: kiao-mcp-hybridflow
+mcp_target_servers:
+  claude:
+  - kiao-hybridflow
+  codex:
+  - kiao-hybridflow
+mcp_config_provenance:
+  kiao-hybridflow: mcp-hybridflow
+local_deployed_files:
+- .claude/agents/agent-planner-analyst.md
+- .codex/agents/agent-planner-analyst.toml
+local_deployed_file_hashes:
+  .claude/agents/agent-planner-analyst.md: sha256:194d6ed45e4a0442397c3101078b58db0fe3ea8d901c69575042b35c1474561f
+  .codex/agents/agent-planner-analyst.toml: sha256:15e5f146fc693ad1a8fefdec57f9e83bcbe5c0dce1630fefa93aae3c383b8ee7
